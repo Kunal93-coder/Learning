@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JEE & NEET Prep Platform</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      color: #222;
+    }
+
+    header {
+      background: #2b4c7e;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background: #203a63;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 15px;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1000px;
+      margin: 30px auto;
+    }
+
+    .section-title {
+      font-size: 24px;
+      margin-bottom: 10px;
+      color: #2b4c7e;
+    }
+
+    .courses {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .course-card {
+      background: white;
+      padding: 15px;
+      border-radius: 6px;
+      border: 1px solid #ddd;
+    }
+
+    .course-card h3 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      color: #203a63;
+    }
+
+    .enroll-btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 8px 12px;
+      background: #2b4c7e;
+      color: white;
+      text-decoration: none;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+
+    .testimonials {
+      margin-top: 40px;
+    }
+
+    .testimonial-box {
+      background: white;
+      border-left: 4px solid #2b4c7e;
+      padding: 15px;
+      margin-bottom: 15px;
+      border-radius: 4px;
+    }
+
+    footer {
+      background: #203a63;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>JEE & NEET Preparation Platform</h1>
+    <p>Your study partner for competitive exams</p>
+  </header>
+
+  <nav>
+    <a href="#courses">Courses</a>
+    <a href="#enroll">Enroll</a>
+    <a href="#testimonials">Testimonials</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="container" id="courses">
+    <h2 class="section-title">Popular Courses</h2>
+    <div class="courses">
+      <div class="course-card">
+        <h3>JEE Full Syllabus Course</h3>
+        <p>Complete Physics, Chemistry, and Math preparation with mock tests and assignments.</p>
+        <a href="#enroll" class="enroll-btn">Enroll Now</a>
+      </div>
+
+      <div class="course-card">
+        <h3>NEET Biology Booster</h3>
+        <p>Strengthen key concepts with detailed notes, diagrams, and weekly tests.</p>
+        <a href="#enroll" class="enroll-btn">Enroll Now</a>
+      </div>
+
+      <div class="course-card">
+        <h3>JEE Advanced Crash Course</h3>
+        <p>Fast revision, high-level questions, and expert tips for the exam.</p>
+        <a href="#enroll" class="enroll-btn">Enroll Now</a>
+      </div>
+
+      <div class="course-card">
+        <h3>NEET Physics & Chemistry Pack</h3>
+        <p>Concept clarity with practice sheets and problem-solving sessions.</p>
+        <a href="#enroll" class="enroll-btn">Enroll Now</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container" id="enroll">
+    <h2 class="section-title">Enrollment</h2>
+    <p>To enroll, fill this simple form. We’ll contact you on email.</p>
+
+    <form action="mailto:example@mail.com" method="post" enctype="text/plain">
+      <label>Name:</label><br />
+      <input type="text" name="name" style="width:100%; padding:8px; margin:8px 0;" required /><br />
+
+      <label>Email:</label><br />
+      <input type="email" name="email" style="width:100%; padding:8px; margin:8px 0;" required /><br />
+
+      <label>Select Course:</label><br />
+      <select name="course" style="width:100%; padding:8px; margin:8px 0;">
+        <option>JEE Full Syllabus Course</option>
+        <option>NEET Biology Booster</option>
+        <option>JEE Advanced Crash Course</option>
+        <option>NEET Physics & Chemistry Pack</option>
+      </select>
+
+      <button type="submit" style="padding:10px 15px; background:#2b4c7e; color:white; border:none; border-radius:4px; margin-top:10px;">Submit</button>
+    </form>
+  </div>
+
+  <div class="container testimonials" id="testimonials">
+    <h2 class="section-title">Student Testimonials</h2>
+
+    <div class="testimonial-box">
+      <p>“This platform helped me improve my weak topics. The mock tests felt very close to the real exam.”</p>
+      <strong>— Rahul, JEE Aspirant</strong>
+    </div>
+
+    <div class="testimonial-box">
+      <p>“The Biology notes were simple and easy to revise. I loved the practice questions.”</p>
+      <strong>— Meera, NEET Aspirant</strong>
+    </div>
+
+    <div class="testimonial-box">
+      <p>“The crash course was perfect for quick revision. Highly recommended.”</p>
+      <strong>— Sameer, JEE Advanced</strong>
+    </div>
+  </div>
+
+  <footer id="contact">
+    <p>Contact us: support@jeeneetprep.com</p>
+    <p>© 2025 JEE & NEET Prep Platform</p>
+  </footer>
+</body>
+</html>
